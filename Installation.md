@@ -1,0 +1,1 @@
+Drag and drop the desired files into the folder named "data" in the directory that contains the Chummer.exe .
